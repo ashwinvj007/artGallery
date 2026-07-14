@@ -1,0 +1,38 @@
+[
+  {
+    "id": "project-codename-omega",
+    "title": "Production Miniatures Case Study",
+    "categoryId": "film-scenic",
+    "client": "Studio Director Name / Production Designer",
+    "turnaroundTime": "14 Days from Brief Approval",
+    "credits": "Official Film Title or Agency Event Name",
+    "scale": "1:5 Scale Physical Model",
+    "materials": "Polyurethane resin, precision CNC timber, lacquer finishes",
+    "description": "A highly detailed production miniature built from rough concept sketches, optimized for practical effects shooting.",
+    "images": ["https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=80"]
+  },
+  {
+    "id": "luxury-estate-blueprint",
+    "title": "Modernist Villa Architectural Rendering",
+    "categoryId": "architectural-drawings",
+    "client": "Private Estate (Chennai)",
+    "turnaroundTime": "10 Days",
+    "credits": "Residential Showcase 2026",
+    "scale": "A0 Format Structural Display",
+    "materials": "Hand-inked archival vellum, digital drafting overlays",
+    "description": "A meticulous, premium blueprint rendering blending engineering accuracy with artistic drafting aesthetic for luxury display frames.",
+    "images": ["https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80"]
+  },
+  {
+    "id": "corporate-3d-relief",
+    "title": "Geometric Executive Boardroom Relief",
+    "categoryId": "spatial-3d-art",
+    "client": "Vanguard Offices",
+    "turnaroundTime": "3 Weeks Fabrications",
+    "credits": "Corporate Interior Renovation",
+    "scale": "8ft x 12ft Wall Integration",
+    "materials": "CNC-milled acoustic oak panels, brushed brass accents",
+    "description": "A multi-layered 3D spatial installation bringing textural shadows, depth, and organic geometry into a modern corporate workspace.",
+    "images": ["https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"]
+  }
+]

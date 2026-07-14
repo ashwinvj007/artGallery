@@ -1,0 +1,32 @@
+[
+  {
+    "id": "film-concept",
+    "title": "Film & Concept Art",
+    "description": "Bespoke concept design, functional maquettes, and practical set pieces engineered to precise directorial blueprints.",
+    "buyerFocus": "Film & TV Production Houses",
+    "subDivisions": [
+      { "slug": "props", "label": "Production Props" },
+      { "slug": "miniatures", "label": "Scale Miniatures" }
+    ]
+  },
+  {
+    "id": "architectural-drawings",
+    "title": "Home Drawings & Architectural Art",
+    "description": "Premium physical and digital schematic illustrations, layout mappings, and stylized blueprint displays for high-end residential estates.",
+    "buyerFocus": "Architects & Luxury Homeowners",
+    "subDivisions": [
+      { "slug": "home-blueprints", "label": "Home Floor Plans" },
+      { "slug": "office-layouts", "label": "Office Layout Mapping" }
+    ]
+  },
+  {
+    "id": "spatial-3d-art",
+    "title": "Corporate & Home 3D Installations",
+    "description": "Dimensional 3D wall reliefs, geometric corporate interior art, and architectural focal installations designed to transform physical spaces.",
+    "buyerFocus": "Interior Designers & Office Developers",
+    "subDivisions": [
+      { "slug": "home-3d", "label": "Home 3D Art" },
+      { "slug": "office-reliefs", "label": "Office Wall Panels" }
+    ]
+  }
+]
